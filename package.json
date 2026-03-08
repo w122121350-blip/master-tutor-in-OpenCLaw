@@ -1,0 +1,23 @@
+{
+  "name": "master-tutor",
+  "version": "1.0.0",
+  "description": "A world-class professor and course design expert that helps you master any subject in 6 steps",
+  "author": "Robin Woo",
+  "license": "MIT",
+  "keywords": [
+    "openclaw",
+    "skill",
+    "education",
+    "learning",
+    "tutor",
+    "master"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/master-tutor"
+  },
+  "openclaw": {
+    "skill": true,
+    "minVersion": "2025.1.0"
+  }
+}
